@@ -1,70 +1,70 @@
-# GitHub Codespaces ♥️ React
+# GitHub Codespaces ♥️ React（中文说明）
 
-Welcome to your shiny new Codespace running React! We've got everything fired up and running for you to explore React.
+欢迎使用在 Codespace 中运行的 React 示例项目！此环境已为你准备好，可以开始探索和修改 React 代码。
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with the what you're seeing right now - where you go from here is up to you!
+从 Git 的角度来看，你也拥有一个空白画布：当前只有一个初始提交，展示的就是你现在看到的内容——接下来如何发展完全由你决定。
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+你在此 Codespace 中的所有操作都仅存在于该 Codespace 内。目前尚未在 GitHub 上创建仓库。如果准备好了，可以点击“Publish Branch”创建仓库并把代码推送上去；如果只是临时试用，删除 Codespace 后内容将永久移除。
 
-This project was bootstrapped for you with [Vite](https://vitejs.dev/).
+本项目使用 [Vite](https://vitejs.dev/) 创建并配置。
 
-## Available Scripts
+## 可用脚本
 
-In the project directory, you can run:
+在项目根目录下，你可以运行以下命令：
 
 ### `npm start`
 
-We've already run this for you in the `Codespaces: server` terminal window below. If you need to stop the server for any reason you can just run `npm start` again to bring it back online.
+开发服务器（已在 `Codespaces: server` 终端为你启动）。如果需要重启或停止服务，可以再次运行 `npm start`。
 
-Runs the app in the development mode.\
-Open [http://localhost:3000/](http://localhost:3000/) in the built-in Simple Browser (`Cmd/Ctrl + Shift + P > Simple Browser: Show`) to view your running application.
+在开发模式下运行应用。\
+打开内置的简单浏览器或在外部浏览器访问 [http://localhost:3000/](http://localhost:3000/) 查看运行中的应用。
 
-The page will reload automatically when you make changes.\
-You may also see any lint errors in the console.
+保存文件后页面会自动重新加载（热重载）。\
+你也可能在控制台看到 lint 报错信息。
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+以交互式 watch 模式启动测试运行器。\
+关于运行测试的更多信息，请参考相应文档。
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+为生产环境构建应用，输出到 `build` 目录。\
+在生产模式下正确打包 React，并对构建结果进行优化以获得最佳性能。
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+构建产物会被压缩且文件名包含哈希值。\
+构建完成后即可部署你的应用。
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+关于部署的更多信息，请参考相关文档。
 
-## Learn More
+## 学习资源
 
-You can learn more in the [Vite documentation](https://vitejs.dev/guide/).
+你可以在以下文档中了解更多信息：
 
-To learn Vitest, a Vite-native testing framework, go to [Vitest documentation](https://vitest.dev/guide/)
+- [Vite 文档](https://vitejs.dev/guide/)
+- [Vitest（Vite 原生测试框架）文档](https://vitest.dev/guide/)
+- [React 文档](https://reactjs.org/)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 代码拆分（Code Splitting）
 
-### Code Splitting
+相关内容请参见： [https://sambitsahoo.com/blog/vite-code-splitting-that-works.html](https://sambitsahoo.com/blog/vite-code-splitting-that-works.html)
 
-This section has moved here: [https://sambitsahoo.com/blog/vite-code-splitting-that-works.html](https://sambitsahoo.com/blog/vite-code-splitting-that-works.html)
+### 分析打包体积
 
-### Analyzing the Bundle Size
+相关内容请参见： [https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer)
 
-This section has moved here: [https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer)
+### 构建渐进式 Web 应用（PWA）
 
-### Making a Progressive Web App
+相关内容请参见： [https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf](https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf)
 
-This section has moved here: [https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf](https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf)
+### 高级配置
 
-### Advanced Configuration
+相关内容请参见： [https://vitejs.dev/guide/build.html#advanced-base-options](https://vitejs.dev/guide/build.html#advanced-base-options)
 
-This section has moved here: [https://vitejs.dev/guide/build.html#advanced-base-options](https://vitejs.dev/guide/build.html#advanced-base-options)
+### 部署
 
-### Deployment
+相关内容请参见： [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
 
-This section has moved here: [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
+### 故障排查
 
-### Troubleshooting
-
-This section has moved here: [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
+相关内容请参见： [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
